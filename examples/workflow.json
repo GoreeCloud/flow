@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "trigger": "file.created",
+  "conditions": [
+    {
+      "op": "eq",
+      "path": "file.kind",
+      "value": "pdf"
+    }
+  ],
+  "actions": [
+    {
+      "type": "preview",
+      "template": "Save {{file.name}}"
+    }
+  ]
+}

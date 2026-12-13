@@ -1,0 +1,14 @@
+{
+  "name": "@goreecloud/flow",
+  "version": "0.1.0-dev",
+  "private": true,
+  "type": "module",
+  "license": "Apache-2.0",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "test": "node --test",
+    "simulate": "node apps/cli/simulate.mjs"
+  }
+}
