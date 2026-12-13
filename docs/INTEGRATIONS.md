@@ -1,0 +1,2 @@
+# Integrations
+All six MIPS applicable, unverified: GC UI original accessible experience; Mesh authorized interoperability; Identity authentication and scoped authorization (operational contract unresolved); Open Sync enrolled recipe/preferences state, not credentials; Wardveil security intake and monitoring; GoreeShield consent/minimization. Relay owns event transport and webhook delivery. API/CLI/scoped MCP must enforce authorization; provider connectors require verified scopes, rate limits, revocation and synthetic integration tests. No live integrations yet.

@@ -1,0 +1,2 @@
+# Security
+Development fixtures only. No real credentials, private workflow data, endpoints or live action execution. Require scoped Identity, tenant isolation, connector allowlists, secret redaction and encryption, egress/SSRF control, process sandboxing, limits, approval gates, auditable cancellation, vulnerability scanning, signed connector provenance and recovery tests before exposure. Wardveil and GoreeShield integrations are mandatory where applicable. Private vulnerability reporting destination must be verified; do not publish sensitive reports in issues.

@@ -1,0 +1,2 @@
+# Competitive objectives
+IFTTT simplicity; Make/Zapier visual multi-step flows; n8n developer flexibility; Node-RED IoT connectivity. Measure time to create first recipe, workflow portability, successful restart recovery, scoped connector permissions, accessible navigation and local execution without remote dependency. Start Activepieces Community, not commercial modules. Research current competitor pain points before declaring parity; no superiority claims.
