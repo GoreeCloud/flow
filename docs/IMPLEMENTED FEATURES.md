@@ -1,2 +1,2 @@
 # Implemented features
-Repository planning baseline only; no runtime or production claims. Subsequent evidence belongs in implementation pull requests.
+Draft implementation: bounded local simulation of version-1 trigger equality, scalar conditions, preview actions, safe own-property reads and token rendering. CLI reads two synthetic JSON files and prints preview results. No external actions, server, persistence, workers, scheduler, real connectors, authentication, recovery, UI or MIPS integration. Tests and evidence in the implementation PR; main remains planning-only until accepted.

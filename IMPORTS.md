@@ -1,2 +1,5 @@
 # Import register
 Candidate: https://github.com/activepieces/activepieces/tree/54b8b479c80076054dda1688ef1fc9d74d1d0156 (0.94.0-hotfix.1). Root license grants MIT Expat outside packages/ee and packages/server/api/src/app/ee and subject to separate third-party rights. Exclude those directories, upstream UI, branding, demo assets and unrelated components. Review actual dependency graph, security, locks, tests, migrations and build inputs before widening scope. Node-RED (Apache-2.0) is optional IoT fallback; Huginn (MIT) monitoring reference; n8n source-available license unsuitable as default open-source foundation. No complete engine imported or qualified at baseline.
+
+## First extraction
+Unmodified own-value.ts and mustache-utils.ts from the pinned revision, verified against upstream Git blob IDs. Both have no imports or runtime dependencies. Original simulator uses own-property reads and tokenization; no expression evaluation, arbitrary code, network or live connectors. Exact upstream license retained. Full engine, worker, sandbox, connector framework and dependencies are still unqualified.
